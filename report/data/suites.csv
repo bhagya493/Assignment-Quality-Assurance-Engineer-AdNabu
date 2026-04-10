@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","41806","test_search_amazon","","2026-04-09","passed","2026-04-09","","test_amazon","",""
+"","6145","test_select","","2026-04-07","passed","2026-04-07","","test_amazon","",""
+"","7492","test_open_amazon","","2026-04-09","passed","2026-04-09","","test_amazon","",""
+"","41950","test_select_cart_add","","2026-04-09","passed","2026-04-09","","test_amazon","",""
